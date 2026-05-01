@@ -1,0 +1,8 @@
+[
+  { "name": "Halley's Comet 1910", "date": "1910-04-20", "description": "Halley's Comet at perihelion" },
+  { "name": "Apollo 11 Launch", "date": "1969-07-16", "description": "First crewed Moon landing mission" },
+  { "name": "Total Solar Eclipse 2024", "date": "2024-04-08", "description": "Eclipse across North America" },
+  { "name": "Supernova 1987A", "date": "1987-02-23", "description": "Brightest supernova since 1604" },
+  { "name": "Galileo's First Telescope", "date": "1610-01-07", "description": "First Jupiter moon observation" },
+  { "name": "Y2K Midnight", "date": "2000-01-01", "description": "Turn of the millennium" }
+]
